@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Riposte** (new **Procs** page): its icon shows while you can press it after a parry, in combat too; dimmed while energy is short. A sound if you like.
+
 ## 0.1.1 beta 1
 
 - **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.

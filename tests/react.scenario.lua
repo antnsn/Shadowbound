@@ -1,0 +1,46 @@
+--@moods: usable nopower unknown cooldown options
+-- Riposte (Procs.lua, LibBound ReactiveWatch): shown while the game says it can be used
+local T = dofile(wb.dir .. "/tests/_rogue.lua")
+local m = wb.mood
+T.rogue({})
+if m ~= "unknown" then wb.state.spells[14251] = "Riposte" end
+wb.login()
+local answer = { usable = false, noPower = false }
+local asked
+wb.G.C_Spell.IsSpellUsable = function(id) asked = id; return answer.usable, answer.noPower end
+wb.fire("SPELL_UPDATE_USABLE")
+wb.advance(2)
+local ns = wb.ns
+local name = "ShadowboundRiposteReact"
+wb.check(not wb.shown(name), "nothing to press yet: hidden")
+local function light(u, n) answer.usable, answer.noPower = u, n; wb.fire("SPELL_UPDATE_USABLE"); wb.advance(0.1) end
+if m == "usable" then
+	light(true, false)
+	wb.check(wb.shown(name), "after a parry: shown")
+	wb.expect("Riposte is asked", asked, 14251)
+	light(false, false)
+	wb.check(not wb.shown(name), "window over: hidden")
+elseif m == "nopower" then
+	light(false, true)
+	wb.check(wb.shown(name) and not ns.reactiveWatches[1].border:IsShown(), "energy short: shown, dimmed")
+elseif m == "unknown" then
+	light(true, false)
+	wb.check(not wb.shown(name), "no talent: hidden")
+elseif m == "cooldown" then
+	light(true, false)
+	wb.fire("UNIT_SPELLCAST_SUCCEEDED", "player", "cast-1", 14251)
+	wb.advance(0.1)
+	wb.check(not wb.shown(name), "just cast: hidden for its cooldown")
+	wb.advance(6.2)
+	wb.check(wb.shown(name), "cooldown over and still usable: shown again")
+elseif m == "options" then
+	wb.slash("/shadow")
+	for i, p in ipairs(ns.optionsState.pages) do if p.title == "Procs" then ns.optionsState.Select(i) end end
+	local found = {}
+	for _, f in ipairs(wb.frames()) do
+		for _, r in ipairs(f.__regions or {}) do
+			if r.__text and r:IsVisible() then found[r.__text] = true end
+		end
+	end
+	wb.check(found["Show Riposte"] and found["Sound when Riposte is ready"], "the Procs page has its switches")
+end
