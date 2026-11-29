@@ -34,7 +34,7 @@ Minimap addons such as EllesmereUI, SexyMap, ElvUI, MinimapButtonBag and broker 
 
 ## How to use it
 
-1. Type `/shadow unlock`, Shift-click the minimap button, or click **Unlock frames** at the bottom of the `/shadow` window.
+1. Type `/shadow unlock`, Shift-click the minimap button, or click **Unlock frames** at the bottom of the `/shadow` window. The window steps aside while you drag and comes back when you lock.
 2. Drag frames into place. Scroll on a frame to resize it.
 3. Click **Lock** on the bar at the top, or type `/shadow lock`.
 4. Made a mess? `/shadow reset` (or **Reset positions** in `/shadow`) puts everything back.
