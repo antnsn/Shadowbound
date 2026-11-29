@@ -6,6 +6,8 @@ local Bound = LibStub("LibBound-1.0")
 -- Spells and items, lowest rank first. Classic IDs; Forever follows Classic content.
 -- Checked in game before each release.
 ns.DATA = {
+	-- Riposte (talent): usable for a few seconds after you parry
+	riposte = { 14251 },
 	-- poison items by kind, lowest rank first
 	poisons = {
 		Instant = { 6947, 6949, 6950, 8926, 8927, 8928 },
