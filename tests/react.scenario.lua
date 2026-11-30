@@ -1,4 +1,4 @@
---@moods: usable nopower unknown cooldown options
+--@moods: usable nopower unknown cooldown options painted plain unlock
 -- Riposte (Procs.lua, LibBound ReactiveWatch): shown while the game says it can be used
 local T = dofile(wb.dir .. "/tests/_rogue.lua")
 local m = wb.mood
@@ -33,6 +33,22 @@ elseif m == "cooldown" then
 	wb.check(not wb.shown(name), "just cast: hidden for its cooldown")
 	wb.advance(6.2)
 	wb.check(wb.shown(name), "cooldown over and still usable: shown again")
+elseif m == "painted" then
+	local w = ns.reactiveWatches[1]
+	light(true, false)
+	wb.check(w.painted:IsShown() and not w.classic:IsShown(), "painted by default")
+	wb.expect("on the sheet while it plays", w.paintTex:GetTexture(), ns.MEDIA .. "RiposteLoop")
+	light(false, false)
+	wb.expect("back on the still", w.paintTex:GetTexture(), ns.MEDIA .. "Riposte")
+elseif m == "plain" then
+	ns.db.riposteReactArt = false
+	light(true, false)
+	local w = ns.reactiveWatches[1]
+	wb.check(w.classic:IsShown() and not w.painted:IsShown(), "Painted off: the game's icon")
+elseif m == "unlock" then
+	wb.slash("/shadow unlock"); wb.advance(0.1)
+	wb.check(wb.shown(name), "unlocked: shown to place it")
+	wb.expect("the still, not the sheet", ns.reactiveWatches[1].paintTex:GetTexture(), ns.MEDIA .. "Riposte")
 elseif m == "options" then
 	wb.slash("/shadow")
 	for i, p in ipairs(ns.optionsState.pages) do if p.title == "Procs" then ns.optionsState.Select(i) end end
@@ -42,5 +58,5 @@ elseif m == "options" then
 			if r.__text and r:IsVisible() then found[r.__text] = true end
 		end
 	end
-	wb.check(found["Show Riposte"] and found["Sound when Riposte is ready"], "the Procs page has its switches")
+	wb.check(found["Show Riposte"] and found["Sound when Riposte is ready"] and found["Painted Riposte"], "the Procs page has its switches")
 end
