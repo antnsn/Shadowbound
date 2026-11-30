@@ -12,7 +12,8 @@ while you can press it, **in combat too**.
 
 ## What it shows
 
-- **The game's icon** with a lit border while you can use it.
+- **A painted icon** (on by default) while you can use it: crossed daggers on a burst of fire, light running up the blade, sparks flying.
+- **The plain look** (untick **Painted Riposte**): the game's icon with a lit border.
 - **Dimmed blue** while it is up but your energy is short.
 - Nothing while it is on cooldown after you used it, or before you have the talent.
 
@@ -23,5 +24,5 @@ Move it with `/shadow unlock`.
 
 ## Settings
 
-In `/shadow`, page **Procs**: **Show Riposte** (on by default) and **Sound when Riposte is ready**
+In `/shadow`, page **Procs**: **Show Riposte** and **Painted Riposte** (both on by default) and **Sound when Riposte is ready**
 (off by default; once each time it lights up).

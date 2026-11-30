@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- **Riposte** (new **Procs** page): its icon shows while you can press it after a parry, in combat too; dimmed while energy is short. A sound if you like.
+- **Riposte** (new **Procs** page): its icon shows while you can press it after a parry, in combat too, as a painting of crossed daggers on a burst of fire (or the game's icon); dimmed while energy is short. A sound if you like.
 
 ## 0.1.1 beta 1
 
