@@ -29,6 +29,7 @@ Shadowbound keeps poison on your weapons and your bags stocked: a card for each 
 - **Press Escape**: beside the game menu you get your Hearthstone.
 
 ## Also in it
+- **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Riposte**: a painted icon (crossed daggers on a burst of fire) shows while you can press it after a parry, in combat too (Procs page, sound optional).
 - **Lockbox service**: post your lockbox offer in Trade with one key press, with your Lockpicking skill; a sound and [Invite]/[Whisper] in chat when someone asks.
 - **Buff key** (Extras page): out of combat, each press applies the poison the top card asks for.
