@@ -60,6 +60,11 @@ Shadowbound is one of the Bound addons, one per class, built on the same core: L
 
 ## Changelog
 <!-- changelog:start -->
+### 0.1.1
+
+- **Riposte** (new **Procs** page): its icon shows while you can press it after a parry, in combat too, as a painting of crossed daggers on a burst of fire (or the game's icon); dimmed while energy is short. A sound if you like.
+- Also from 0.1.1 beta 1 below: **Unlock frames** in the options window steps the window aside while you drag.
+
 ### 0.1.1 beta 1
 
 - **Unlock frames** in the options window steps the window aside so you can drag the frames; locking them brings it back. From LibBound.

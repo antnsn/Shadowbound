@@ -1,8 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - **Riposte** (new **Procs** page): its icon shows while you can press it after a parry, in combat too, as a painting of crossed daggers on a burst of fire (or the game's icon); dimmed while energy is short. A sound if you like.
+- Also from 0.1.1 beta 1 below: **Unlock frames** in the options window steps the window aside while you drag.
 
 ## 0.1.1 beta 1
 
