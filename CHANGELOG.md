@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.
+
 ## 0.1.1
 
 - **Riposte** (new **Procs** page): its icon shows while you can press it after a parry, in combat too, as a painting of crossed daggers on a burst of fire (or the game's icon); dimmed while energy is short. A sound if you like.
