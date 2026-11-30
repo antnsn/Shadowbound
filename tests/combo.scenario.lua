@@ -81,8 +81,8 @@ elseif m == "unlocked" then
 	wb.expect("shown while unlocked, to place it", wb.shown("ShadowboundComboFrame"), true)
 	wb.check(Lit() > 0, "with some drops lit, to see its size")
 	local moved = false
-	for _, mv in ipairs(wb.ns.movers) do if mv.frame == bar then moved = mv.key == "cpPoint" end end
-	wb.check(moved, "it can be moved (saved as cpPoint)")
+	for _, mv in ipairs(wb.ns.movers) do if mv.frame == bar then moved = mv.key == "comboPoint" end end
+	wb.check(moved, "it can be moved (saved as comboPoint, not Camp Benefits' cpPoint)")
 	wb.ns.ToggleMove()
 	wb.expect("hidden again once locked", wb.shown("ShadowboundComboFrame"), false)
 elseif m == "flat" or m == "blizzard" then
