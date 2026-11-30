@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.3
 
 - The **combo points** frame has its own position now: it shared one with the Camp Benefits card, so moving one moved both. Its place resets once.
 - **/shadow procs** prints what the proc watches set up, for bug reports. From LibBound.

@@ -61,6 +61,12 @@ Shadowbound is one of the Bound addons, one per class, built on the same core: L
 
 ## Changelog
 <!-- changelog:start -->
+### 0.1.3
+
+- The **combo points** frame has its own position now: it shared one with the Camp Benefits card, so moving one moved both. Its place resets once.
+- **/shadow procs** prints what the proc watches set up, for bug reports. From LibBound.
+- Option descriptions that wrap to a third line no longer run into the switch below. From LibBound.
+
 ### 0.1.2
 
 - **Hide buff cards while mounted** and **in cities and inns** (Skin page, General; both off by default): the buff cards and their warnings wait until you get off or leave town. From LibBound.
