@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Right-click a card to dismiss it** until it is fixed: it stays away through a fight or a ride, and comes back the next time it is needed. A right-click never casts. From LibBound 62.
+
 ## 0.1.3
 
 - The **combo points** frame has its own position now: it shared one with the Camp Benefits card, so moving one moved both. Its place resets once.
