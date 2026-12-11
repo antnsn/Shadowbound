@@ -29,6 +29,7 @@ Shadowbound keeps poison on your weapons and your bags stocked: a card for each 
 - **Press Escape**: beside the game menu you get your Hearthstone.
 
 ## Also in it
+- **DoT timers** (DoTs page): your bleeds and Expose Armor on the target as bars or a timeline, drawn by the game so they keep running in dungeons.
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
 - **Riposte**: a painted icon (crossed daggers on a burst of fire) shows while you can press it after a parry, in combat too (Procs page, sound optional).

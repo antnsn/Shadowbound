@@ -18,4 +18,5 @@ Poisons.lua
 Reagents.lua
 Service.lua
 Procs.lua
+Dots.lua
 Options.lua
