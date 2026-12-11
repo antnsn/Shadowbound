@@ -20,3 +20,4 @@ Shadowbound does a few small rogue jobs for you. Each page below covers one of t
 - [Explanations](explanations.html): what each card and button does, in the tooltip.
 - [Frames and minimap](frames-and-minimap.html): moving and resizing frames, the grid, and the minimap button.
 - [Skins](skins.html): Shadow, classic Blizzard or flat.
+- [DoT timers](dots.html): your bleeds and Expose Armor on the target with the time left, as bars or a timeline.
