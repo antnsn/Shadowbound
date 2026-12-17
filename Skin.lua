@@ -81,7 +81,7 @@ Bound.InstallSkin(ns, {
 	skins = { shadow = shadow },
 	order = { "shadow", "blizzard", "flat" },
 	default = "shadow",
-	about = { shadow = "Near-black with a purple edge, teal light, smoke and small blades." },
+	about = { shadow = "Near-black, a purple edge, teal light, smoke and blades." },
 })
 Bound.InstallBuffTimers(ns)
 Bound.InstallMinimap(ns)
