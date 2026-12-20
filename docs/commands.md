@@ -34,6 +34,7 @@ Everything in Shadowbound can be set in the options window (`/shadow`). These ch
 | `/shadow grid` | Turns snapping to the grid on or off. |
 | `/shadow grid 30` | Sets the grid size (4 to 100) and turns snapping on. |
 | `/shadow minimap` | Shows or hides the minimap button. |
+| `/shadow stats` | Shows or hides the [stats panel](features/stats.html) beside the character sheet. |
 
 ## Tooltips
 
