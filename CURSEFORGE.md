@@ -32,7 +32,7 @@ Shadowbound keeps poison on your weapons and your bags stocked: a card for each 
 - **DoT timers** (DoTs page): your bleeds and Expose Armor on the target as bars, drawn by the game so they keep running in dungeons, and every mob you DoT in a frame of its own with a timer per DoT, your target framed.
 - **Dismiss a card**: right-click it, and it stays away until the problem is fixed.
 - **Riding or in town**: buff cards can wait while you're mounted or in a city or inn (Skin page, off by default).
-- **Riposte**: a painted icon (crossed daggers on a burst of fire) shows while you can press it after a parry, in combat too (Procs page, sound optional).
+- **Riposte**: a painted icon (crossed daggers on a burst of fire) shows while you can press it after a parry, in combat too; a parry while Riposte still cools down shows it grey with the cooldown sweeping over it (Procs page, sound optional).
 - **Lockbox service**: post your lockbox offer in Trade with one key press, with your Lockpicking skill; a sound and [Invite]/[Whisper] in chat when someone asks.
 - **Buff key** (Extras page): out of combat, each press applies the poison the top card asks for.
 - **Well Rested and Well Fed**: a countdown before they run out, with a sound if you like.
@@ -64,6 +64,18 @@ Shadowbound is one of the Bound addons, one per class, built on the same core: L
 
 ## Changelog
 <!-- changelog:start -->
+### 0.2.0
+
+- **A second parry right after Riposte shows at once.** When you parry again while Riposte still cools down, the icon used to stay hidden until the cooldown was over, so it came late or not at all. Now it shows grey with the cooldown sweeping over it, and lights up (with the sound, if on) when you can press it. From LibBound 96.
+- **Stats beside the character sheet** (new **Stats** page): a panel on the right of the character sheet with the stats your spec gears for (attack power, Agility, crit, hit, expertise). It picks the spec from your talent points; on the page you can pick another, and tick any row on or off. Hit reads `5.0% / 8%`: what you have and the cap, green once you reach it (the caps are settings). The first switch on the page, or `/shadow stats`, turns the whole panel off. From LibBound 94.
+- **Your bleeds and Expose Armor on the target, with timers** (**DoTs** page): a bar per debuff. The game draws the timers, so they keep running in dungeon fights where addons can't read the target's debuffs. A debuff you haven't put on shows dim; the last 3 seconds pulse. From LibBound 81-82.
+- **No reminders while you're dead.** Cards stay hidden while you're dead or running back as a spirit, and come back once you're alive. From LibBound 67.
+- **A shorter Procs page.** **Painted** and **Sound** sit side by side under each ability, with what they do said once below. From LibBound 93.
+- **Every mob you DoT, in a frame of its own.** Like DoTimer: a block per mob with a timer per DoT, your target framed, and a mob's raid mark and "focus" next to its name. Where Forever hides which mob is which (dungeons), it follows mobs by their nameplates: turn on enemy nameplates (V). `/shadow dots` says for each DoT cast whether it was listed and why. Move it with the other frames; turn it off on the **DoTs** page. From LibBound 92-93.
+- **A right-click doesn't minimize the DoT frames** unless you turn on **Can be minimized** on the **DoTs** page (off by default). From LibBound 93.
+- **A tidier DoTs page.** The switch per debuff sits two to a row, only for debuffs you know. From LibBound 93.
+- **Options pages fit.** The Camp page's Enchanted Lute switch fits on one line, and the shadow skin's description is no longer cut off on the **Skin** page. From LibBound 93.
+
 ### 0.1.5
 
 - **Options look clearer.** A choice with a few short values shows them side by side, a longer list opens as a dropdown. Sliders show their range, and a click on the number lets you type one. **Reset positions** asks for a second click. From LibBound 63-64.
