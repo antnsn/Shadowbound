@@ -15,7 +15,8 @@ while you can press it, **in combat too**.
 - **A painted icon** (on by default) while you can use it: crossed daggers on a burst of fire, light running up the blade, sparks flying.
 - **The plain look** (untick **Painted Riposte**): the game's icon with a lit border.
 - **Dimmed blue** while it is up but your energy is short.
-- Nothing while it is on cooldown after you used it, or before you have the talent.
+- **Grey, with the cooldown sweeping over it**, when you parry again while it still cools down after you used it. It lights up when you can press it.
+- Nothing before you have the talent.
 
 Forever hides your buffs from addons in combat, but not whether a spell can be used: Shadowbound asks the game the same way your action bars do.
 {: .note }

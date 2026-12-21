@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **A second parry right after Riposte shows at once.** When you parry again while Riposte still cools down, the icon used to stay hidden until the cooldown was over, so it came late or not at all. Now it shows grey with the cooldown sweeping over it, and lights up (with the sound, if on) when you can press it. From LibBound 96.
 - **Stats beside the character sheet** (new **Stats** page): a panel on the right of the character sheet with the stats your spec gears for (attack power, Agility, crit, hit, expertise). It picks the spec from your talent points; on the page you can pick another, and tick any row on or off. Hit reads `5.0% / 8%`: what you have and the cap, green once you reach it (the caps are settings). The first switch on the page, or `/shadow stats`, turns the whole panel off. From LibBound 94.
 - **Your bleeds and Expose Armor on the target, with timers** (**DoTs** page): a bar per debuff. The game draws the timers, so they keep running in dungeon fights where addons can't read the target's debuffs. A debuff you haven't put on shows dim; the last 3 seconds pulse. From LibBound 81-82.
 - **No reminders while you're dead.** Cards stay hidden while you're dead or running back as a spirit, and come back once you're alive. From LibBound 67.
