@@ -30,9 +30,16 @@ elseif m == "cooldown" then
 	light(true, false)
 	wb.fire("UNIT_SPELLCAST_SUCCEEDED", "player", "cast-1", 14251)
 	wb.advance(0.1)
-	wb.check(not wb.shown(name), "just cast: hidden for its cooldown")
+	-- usable still (a second parry): shown on the still with the cooldown on it, lit when it is over
+	local w = ns.reactiveWatches[1]
+	wb.check(wb.shown(name), "just cast and usable still: shown")
+	wb.check(not w.loop:IsPlaying() and w.sweep:IsShown(), "but cooling: the still, with the cooldown on it")
 	wb.advance(6.2)
-	wb.check(wb.shown(name), "cooldown over and still usable: shown again")
+	wb.check(wb.shown(name) and w.loop:IsPlaying() and not w.sweep:IsShown(), "cooldown over and still usable: lit again")
+	-- a cast that used the parry up hides it, cooldown or not
+	wb.fire("UNIT_SPELLCAST_SUCCEEDED", "player", "cast-2", 14251)
+	light(false, false)
+	wb.check(not wb.shown(name), "cast, no parry left: hidden")
 elseif m == "painted" then
 	local w = ns.reactiveWatches[1]
 	light(true, false)
