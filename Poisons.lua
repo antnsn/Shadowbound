@@ -87,6 +87,7 @@ end
 local M = {}
 ns.modules[#ns.modules + 1] = M
 local cards, overlays = {}, {}
+ns.AddReminder("poison", "Weapon poisons") -- poisonWhen: when the two cards may show (LibBound 98)
 
 local function UpdateHand(h)
 	local card, overlay = cards[h.key], overlays[h.key]
@@ -96,7 +97,7 @@ local function UpdateHand(h)
 		return
 	end
 	local show, status, urgent, macro, name = false, nil, false, nil, nil
-	if ns.db[h.key .. "Poison"] and not ns.InCombat() and ns.HasWeapon(h.slot) and ns.CarriesPoison() then
+	if ns.db[h.key .. "Poison"] and ns.ShowWhen("poison") and not ns.InCombat() and ns.HasWeapon(h.slot) and ns.CarriesPoison() then
 		local left, unknown = ns.PoisonLeft(h.slot)
 		local need = (not left and not unknown) or (left and left <= ns.db.poisonMinutes * 60)
 		if need then
