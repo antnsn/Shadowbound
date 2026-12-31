@@ -12,6 +12,8 @@ if [ ! -f "$src/tests/layout.lua" ]; then echo "$src has no tests/layout.lua: up
 if [ ! -f "$src/Stats.lua" ] || [ ! -f "$src/tests/stats.lua" ]; then echo "$src has no Stats.lua or tests/stats.lua: update LibBound (94 or later)" >&2; exit 1; fi
 # the cooldown scenario (tests/react.scenario.lua) needs the cooldown sweep of LibBound 96 or later
 if ! grep -q "w.sweep" "$src/ReactiveWatch.lua"; then echo "$src/ReactiveWatch.lua has no cooldown sweep: update LibBound (96 or later)" >&2; exit 1; fi
+# "Show when" (Reminders.lua) and its scenario need LibBound 98 or later
+if [ ! -f "$src/Reminders.lua" ] || [ ! -f "$src/tests/reminders.lua" ]; then echo "$src has no Reminders.lua or tests/reminders.lua: update LibBound (98 or later)" >&2; exit 1; fi
 rm -rf "$dst"; mkdir -p "$dst"
 cp "$src/LibBound.xml" "$src/LICENSE" "$src"/*.lua "$dst/" # every LibBound file, so a new one needs no change here
 # the minimap button's libraries (LibBound.xml loads them)
@@ -19,5 +21,5 @@ for d in CallbackHandler-1.0 LibDataBroker-1.1 LibDBIcon-1.0; do
 	mkdir -p "$dst/Libs/$d"; cp "$src/Libs/$d/"*.lua "$dst/Libs/$d/"
 done
 # the helpers the scenarios load (tests/layout.lua, tests/stats.lua; not in release zips)
-mkdir -p "$dst/tests"; cp "$src/tests/layout.lua" "$src/tests/stats.lua" "$dst/tests/"
+mkdir -p "$dst/tests"; cp "$src/tests/layout.lua" "$src/tests/stats.lua" "$src/tests/reminders.lua" "$dst/tests/"
 echo "LibBound synced into $dst"

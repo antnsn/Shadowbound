@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Show when, per reminder** (new **Reminders** page): **Always** (default), **Only in a group** (party or raid) or **Hide in raid**. While it says no there is no card, no warning, and the buff key skips it. For Weapon poisons, Well-Rested, Well Fed and Camp Benefits. From LibBound 98.
+
 ## 0.2.0
 
 - **A second parry right after Riposte shows at once.** When you parry again while Riposte still cools down, the icon used to stay hidden until the cooldown was over, so it came late or not at all. Now it shows grey with the cooldown sweeping over it, and lights up (with the sound, if on) when you can press it. From LibBound 96.
